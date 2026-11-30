@@ -1,127 +1,127 @@
 {
-  "last_update": "2026-11-29",
-  "repo_count": 286,
-  "week_snapshot": "2026-11-22",
+  "last_update": "2026-11-30",
+  "repo_count": 291,
+  "week_snapshot": "2026-11-23",
   "top": [
     {
       "rank": 1,
-      "full_name": "ItsNotRexed/Leonida",
-      "stars": 16628,
-      "week_growth": 9494
+      "full_name": "BaaRai/ARTEX",
+      "stars": 26006,
+      "week_growth": 9492
     },
     {
       "rank": 2,
       "full_name": "morluto/rea",
-      "stars": 482429,
-      "week_growth": 9423
+      "stars": 483691,
+      "week_growth": 9241
     },
     {
       "rank": 3,
       "full_name": "Ebony-Vinyl/dsh-our-free-model",
-      "stars": 89991,
-      "week_growth": 6733
+      "stars": 90874,
+      "week_growth": 6645
     },
     {
       "rank": 4,
       "full_name": "firecrawl/firecrawl",
-      "stars": 212436,
-      "week_growth": 6073
+      "stars": 213146,
+      "week_growth": 5927
     },
     {
       "rank": 5,
       "full_name": "obra/superpowers",
-      "stars": 329274,
-      "week_growth": 5438
+      "stars": 330071,
+      "week_growth": 5733
     },
     {
       "rank": 6,
       "full_name": "mattpocock/skills",
-      "stars": 334947,
-      "week_growth": 5080
+      "stars": 335761,
+      "week_growth": 5053
     },
     {
       "rank": 7,
-      "full_name": "storytold/craft-anything",
-      "stars": 45306,
-      "week_growth": 4819
+      "full_name": "DietrichGebert/ponytail",
+      "stars": 201632,
+      "week_growth": 4613
     },
     {
       "rank": 8,
-      "full_name": "DietrichGebert/ponytail",
-      "stars": 200928,
-      "week_growth": 4466
+      "full_name": "storytold/craft-anything",
+      "stars": 45877,
+      "week_growth": 4435
     },
     {
       "rank": 9,
       "full_name": "ccch1mneyyy/dsh-Go",
-      "stars": 34109,
-      "week_growth": 4382
+      "stars": 34740,
+      "week_growth": 4399
     },
     {
       "rank": 10,
       "full_name": "affaan-m/ECC",
-      "stars": 312595,
-      "week_growth": 4133
+      "stars": 313135,
+      "week_growth": 4003
     },
     {
       "rank": 11,
-      "full_name": "sindresorhus/awesome",
-      "stars": 544540,
-      "week_growth": 3921
+      "full_name": "ersinkoc/phonebox",
+      "stars": 9086,
+      "week_growth": 3943
     },
     {
       "rank": 12,
-      "full_name": "erkamyaman/rust-anything",
-      "stars": 11213,
-      "week_growth": 3692
+      "full_name": "sindresorhus/awesome",
+      "stars": 545079,
+      "week_growth": 3865
     },
     {
       "rank": 13,
       "full_name": "jub0t/Concat",
-      "stars": 22968,
-      "week_growth": 3501
+      "stars": 23370,
+      "week_growth": 3688
     },
     {
       "rank": 14,
-      "full_name": "anefzaoui/misterdownloadmanager",
-      "stars": 19318,
-      "week_growth": 3455
+      "full_name": "erkamyaman/rust-anything",
+      "stars": 11680,
+      "week_growth": 3534
     },
     {
       "rank": 15,
       "full_name": "anthropics/skills",
-      "stars": 202013,
-      "week_growth": 3437
+      "stars": 202447,
+      "week_growth": 3333
     },
     {
       "rank": 16,
-      "full_name": "boykopovar/AnyPS5",
-      "stars": 63164,
-      "week_growth": 3425
+      "full_name": "heydamir/unslop",
+      "stars": 23678,
+      "week_growth": 3286
     },
     {
       "rank": 17,
-      "full_name": "heydamir/unslop",
-      "stars": 23207,
-      "week_growth": 3366
+      "full_name": "yetone/magpie",
+      "stars": 43391,
+      "week_growth": 3230
     },
     {
       "rank": 18,
       "full_name": "deepseek-ai/deepseek-harness",
-      "stars": 288501,
-      "week_growth": 3332
+      "stars": 288912,
+      "week_growth": 3216
     },
     {
       "rank": 19,
-      "full_name": "yetone/magpie",
-      "stars": 42971,
-      "week_growth": 3140
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "stars": 22938,
+      "week_growth": 2945
     },
     {
       "rank": 20,
-      "full_name": "lemomo-ai/lemo-opuscar",
-      "stars": 22516,
-      "week_growth": 2952
+      "full_name": "boykopovar/AnyPS5",
+      "stars": 63328,
+      "week_growth": 2871
     }
   ]
 }
