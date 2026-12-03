@@ -1,127 +1,127 @@
 {
-  "last_update": "2026-12-02",
-  "repo_count": 297,
-  "week_snapshot": "2026-11-25",
+  "last_update": "2026-12-03",
+  "repo_count": 302,
+  "week_snapshot": "2026-11-26",
   "top": [
     {
       "rank": 1,
       "full_name": "BaaRai/ARTEX",
-      "stars": 29739,
-      "week_growth": 10139
+      "stars": 31223,
+      "week_growth": 10082
     },
     {
       "rank": 2,
       "full_name": "morluto/rea",
-      "stars": 487178,
-      "week_growth": 9656
+      "stars": 488507,
+      "week_growth": 9716
     },
     {
       "rank": 3,
       "full_name": "Ebony-Vinyl/dsh-our-free-model",
-      "stars": 92909,
-      "week_growth": 6457
+      "stars": 93626,
+      "week_growth": 6168
     },
     {
       "rank": 4,
       "full_name": "firecrawl/firecrawl",
-      "stars": 215242,
-      "week_growth": 6039
+      "stars": 216230,
+      "week_growth": 5925
     },
     {
       "rank": 5,
       "full_name": "mattpocock/skills",
-      "stars": 337815,
-      "week_growth": 5422
+      "stars": 338597,
+      "week_growth": 5533
     },
     {
       "rank": 6,
-      "full_name": "ccch1mneyyy/dsh-Go",
-      "stars": 36911,
-      "week_growth": 5389
+      "full_name": "DietrichGebert/ponytail",
+      "stars": 204296,
+      "week_growth": 5418
     },
     {
       "rank": 7,
-      "full_name": "DietrichGebert/ponytail",
-      "stars": 203583,
-      "week_growth": 5350
+      "full_name": "obra/superpowers",
+      "stars": 332240,
+      "week_growth": 5408
     },
     {
       "rank": 8,
-      "full_name": "obra/superpowers",
-      "stars": 331316,
-      "week_growth": 5291
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "stars": 37573,
+      "week_growth": 5364
     },
     {
       "rank": 9,
       "full_name": "affaan-m/ECC",
-      "stars": 315209,
-      "week_growth": 4876
+      "stars": 315916,
+      "week_growth": 5064
     },
     {
       "rank": 10,
       "full_name": "ersinkoc/phonebox",
-      "stars": 10640,
-      "week_growth": 4518
+      "stars": 11400,
+      "week_growth": 4772
     },
     {
       "rank": 11,
       "full_name": "storytold/craft-anything",
-      "stars": 47401,
-      "week_growth": 4375
+      "stars": 48078,
+      "week_growth": 4374
     },
     {
       "rank": 12,
-      "full_name": "jub0t/Concat",
-      "stars": 24144,
-      "week_growth": 4081
+      "full_name": "sindresorhus/awesome",
+      "stars": 547093,
+      "week_growth": 4110
     },
     {
       "rank": 13,
-      "full_name": "sindresorhus/awesome",
-      "stars": 546502,
-      "week_growth": 4030
+      "full_name": "heydamir/unslop",
+      "stars": 25766,
+      "week_growth": 3937
     },
     {
       "rank": 14,
-      "full_name": "heydamir/unslop",
-      "stars": 25211,
-      "week_growth": 3831
+      "full_name": "jub0t/Concat",
+      "stars": 24418,
+      "week_growth": 3878
     },
     {
       "rank": 15,
-      "full_name": "erkamyaman/rust-anything",
-      "stars": 13050,
-      "week_growth": 3716
+      "full_name": "4lwayz/portwatch-vi",
+      "stars": 8351,
+      "week_growth": 3833
     },
     {
       "rank": 16,
-      "full_name": "yetone/magpie",
-      "stars": 44850,
-      "week_growth": 3666
+      "full_name": "erkamyaman/rust-anything",
+      "stars": 13464,
+      "week_growth": 3741
     },
     {
       "rank": 17,
-      "full_name": "anthropics/skills",
-      "stars": 203603,
-      "week_growth": 3485
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "stars": 24924,
+      "week_growth": 3665
     },
     {
       "rank": 18,
-      "full_name": "deepseek-ai/deepseek-harness",
-      "stars": 290134,
-      "week_growth": 3426
+      "full_name": "yetone/magpie",
+      "stars": 45335,
+      "week_growth": 3652
     },
     {
       "rank": 19,
-      "full_name": "lemomo-ai/lemo-opuscar",
-      "stars": 24183,
-      "week_growth": 3375
+      "full_name": "janestreet/agent_skills",
+      "stars": 15270,
+      "week_growth": 3410
     },
     {
       "rank": 20,
-      "full_name": "Marvisak/VIctory",
-      "stars": 14660,
-      "week_growth": 2949
+      "full_name": "deepseek-ai/deepseek-harness",
+      "stars": 290593,
+      "week_growth": 3379
     }
   ]
 }
