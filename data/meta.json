@@ -1,127 +1,127 @@
 {
-  "last_update": "2026-12-09",
-  "repo_count": 311,
-  "week_snapshot": "2026-12-02",
+  "last_update": "2026-12-10",
+  "repo_count": 314,
+  "week_snapshot": "2026-12-03",
   "top": [
     {
       "rank": 1,
       "full_name": "Niko1221/Strata",
-      "stars": 58283,
-      "week_growth": 8215
+      "stars": 59455,
+      "week_growth": 9098
     },
     {
       "rank": 2,
       "full_name": "morluto/rea",
-      "stars": 494149,
-      "week_growth": 6971
+      "stars": 495319,
+      "week_growth": 6812
     },
     {
       "rank": 3,
-      "full_name": "mattpocock/skills",
-      "stars": 343251,
-      "week_growth": 5436
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "stars": 43236,
+      "week_growth": 5663
     },
     {
       "rank": 4,
-      "full_name": "BaaRai/ARTEX",
-      "stars": 35149,
-      "week_growth": 5410
+      "full_name": "mattpocock/skills",
+      "stars": 344073,
+      "week_growth": 5476
     },
     {
       "rank": 5,
-      "full_name": "affaan-m/ECC",
-      "stars": 319814,
-      "week_growth": 4605
+      "full_name": "BaaRai/ARTEX",
+      "stars": 36122,
+      "week_growth": 4899
     },
     {
       "rank": 6,
-      "full_name": "ccch1mneyyy/dsh-Go",
-      "stars": 41268,
-      "week_growth": 4357
+      "full_name": "affaan-m/ECC",
+      "stars": 320597,
+      "week_growth": 4681
     },
     {
       "rank": 7,
       "full_name": "DietrichGebert/ponytail",
-      "stars": 207526,
-      "week_growth": 3943
+      "stars": 208243,
+      "week_growth": 3947
     },
     {
       "rank": 8,
       "full_name": "obra/superpowers",
-      "stars": 335201,
-      "week_growth": 3885
+      "stars": 335793,
+      "week_growth": 3553
     },
     {
       "rank": 9,
-      "full_name": "janestreet/agent_skills",
-      "stars": 17939,
-      "week_growth": 3866
+      "full_name": "ersinkoc/phonebox",
+      "stars": 14897,
+      "week_growth": 3497
     },
     {
       "rank": 10,
-      "full_name": "ersinkoc/phonebox",
-      "stars": 14400,
-      "week_growth": 3760
+      "full_name": "sindresorhus/awesome",
+      "stars": 550414,
+      "week_growth": 3321
     },
     {
       "rank": 11,
       "full_name": "storytold/craft-anything",
-      "stars": 50783,
-      "week_growth": 3382
+      "stars": 51274,
+      "week_growth": 3196
     },
     {
       "rank": 12,
       "full_name": "Ebony-Vinyl/dsh-our-free-model",
-      "stars": 96267,
-      "week_growth": 3358
+      "stars": 96718,
+      "week_growth": 3092
     },
     {
       "rank": 13,
-      "full_name": "sindresorhus/awesome",
-      "stars": 549804,
-      "week_growth": 3302
+      "full_name": "janestreet/agent_skills",
+      "stars": 18176,
+      "week_growth": 2906
     },
     {
       "rank": 14,
-      "full_name": "firecrawl/firecrawl",
-      "stars": 218515,
-      "week_growth": 3273
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "stars": 27688,
+      "week_growth": 2764
     },
     {
       "rank": 15,
-      "full_name": "lemomo-ai/lemo-opuscar",
-      "stars": 27307,
-      "week_growth": 3124
+      "full_name": "heydamir/unslop",
+      "stars": 28496,
+      "week_growth": 2730
     },
     {
       "rank": 16,
-      "full_name": "heydamir/unslop",
-      "stars": 27953,
-      "week_growth": 2742
+      "full_name": "andrewyng/openworker",
+      "stars": 22762,
+      "week_growth": 2643
     },
     {
       "rank": 17,
-      "full_name": "andrewyng/openworker",
-      "stars": 22365,
-      "week_growth": 2592
+      "full_name": "firecrawl/firecrawl",
+      "stars": 218843,
+      "week_growth": 2613
     },
     {
       "rank": 18,
       "full_name": "anthropics/skills",
-      "stars": 206126,
-      "week_growth": 2523
+      "stars": 206587,
+      "week_growth": 2555
     },
     {
       "rank": 19,
       "full_name": "deepseek-ai/deepseek-harness",
-      "stars": 292568,
-      "week_growth": 2434
+      "stars": 292980,
+      "week_growth": 2387
     },
     {
       "rank": 20,
       "full_name": "erkamyaman/rust-anything",
-      "stars": 15455,
-      "week_growth": 2405
+      "stars": 15820,
+      "week_growth": 2356
     }
   ]
 }
