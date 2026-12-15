@@ -1,127 +1,127 @@
 {
-  "last_update": "2026-12-14",
-  "repo_count": 321,
-  "week_snapshot": "2026-12-07",
+  "last_update": "2026-12-15",
+  "repo_count": 323,
+  "week_snapshot": "2026-12-08",
   "top": [
     {
       "rank": 1,
       "full_name": "ccch1mneyyy/dsh-Go",
-      "stars": 53003,
-      "week_growth": 13226
+      "stars": 56508,
+      "week_growth": 15946
     },
     {
       "rank": 2,
-      "full_name": "larpcity/larp",
-      "stars": 16861,
-      "week_growth": 10206
+      "full_name": "wrong-nebula/sculta",
+      "stars": 27990,
+      "week_growth": 14690
     },
     {
       "rank": 3,
-      "full_name": "Niko1221/Strata",
-      "stars": 63118,
-      "week_growth": 8446
+      "full_name": "BaaRai/ARTEX",
+      "stars": 42602,
+      "week_growth": 8147
     },
     {
       "rank": 4,
-      "full_name": "microsoft/FreeHand",
-      "stars": 11607,
-      "week_growth": 7680
+      "full_name": "morluto/rea",
+      "stars": 500357,
+      "week_growth": 7324
     },
     {
       "rank": 5,
-      "full_name": "BaaRai/ARTEX",
-      "stars": 40993,
-      "week_growth": 7401
+      "full_name": "Niko1221/Strata",
+      "stars": 64106,
+      "week_growth": 7035
     },
     {
       "rank": 6,
-      "full_name": "morluto/rea",
-      "stars": 499014,
-      "week_growth": 7347
+      "full_name": "DietrichGebert/ponytail",
+      "stars": 213776,
+      "week_growth": 6878
     },
     {
       "rank": 7,
-      "full_name": "DietrichGebert/ponytail",
-      "stars": 212842,
-      "week_growth": 6736
+      "full_name": "larpcity/larp",
+      "stars": 16861,
+      "week_growth": 6560
     },
     {
       "rank": 8,
       "full_name": "mattpocock/skills",
-      "stars": 346802,
-      "week_growth": 5351
+      "stars": 348047,
+      "week_growth": 5626
     },
     {
       "rank": 9,
-      "full_name": "affaan-m/ECC",
-      "stars": 322682,
-      "week_growth": 4849
+      "full_name": "microsoft/FreeHand",
+      "stars": 12207,
+      "week_growth": 5301
     },
     {
       "rank": 10,
-      "full_name": "sindresorhus/awesome",
-      "stars": 552511,
-      "week_growth": 3790
+      "full_name": "affaan-m/ECC",
+      "stars": 323334,
+      "week_growth": 4448
     },
     {
       "rank": 11,
-      "full_name": "obra/superpowers",
-      "stars": 337602,
-      "week_growth": 3544
+      "full_name": "gary23w/f-ck_data_brokers",
+      "stars": 8917,
+      "week_growth": 3935
     },
     {
       "rank": 12,
-      "full_name": "NousResearch/hermes-agent",
-      "stars": 272007,
-      "week_growth": 3174
+      "full_name": "sindresorhus/awesome",
+      "stars": 553187,
+      "week_growth": 3884
     },
     {
       "rank": 13,
-      "full_name": "lemomo-ai/lemo-opuscar",
-      "stars": 29616,
-      "week_growth": 3154
+      "full_name": "NousResearch/hermes-agent",
+      "stars": 272852,
+      "week_growth": 3718
     },
     {
       "rank": 14,
-      "full_name": "deepseek-ai/deepseek-harness",
-      "stars": 294804,
-      "week_growth": 3123
+      "full_name": "obra/superpowers",
+      "stars": 338360,
+      "week_growth": 3673
     },
     {
       "rank": 15,
-      "full_name": "ersinkoc/phonebox",
-      "stars": 16268,
-      "week_growth": 3013
+      "full_name": "deepseek-ai/deepseek-harness",
+      "stars": 295532,
+      "week_growth": 3361
     },
     {
       "rank": 16,
-      "full_name": "heydamir/unslop",
-      "stars": 30034,
-      "week_growth": 2977
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "stars": 29989,
+      "week_growth": 3082
     },
     {
       "rank": 17,
-      "full_name": "storytold/craft-anything",
-      "stars": 52556,
-      "week_growth": 2853
+      "full_name": "ersinkoc/phonebox",
+      "stars": 16823,
+      "week_growth": 2930
     },
     {
       "rank": 18,
-      "full_name": "mxhm11cr/WSM",
-      "stars": 7396,
-      "week_growth": 2799
+      "full_name": "heydamir/unslop",
+      "stars": 30474,
+      "week_growth": 2913
     },
     {
       "rank": 19,
       "full_name": "Ebony-Vinyl/dsh-our-free-model",
-      "stars": 98181,
-      "week_growth": 2782
+      "stars": 98679,
+      "week_growth": 2794
     },
     {
       "rank": 20,
-      "full_name": "anthropics/skills",
-      "stars": 207931,
-      "week_growth": 2687
+      "full_name": "storytold/craft-anything",
+      "stars": 52970,
+      "week_growth": 2690
     }
   ]
 }
