@@ -1,127 +1,127 @@
 {
-  "last_update": "2026-12-21",
+  "last_update": "2026-12-22",
   "repo_count": 343,
-  "week_snapshot": "2026-12-14",
+  "week_snapshot": "2026-12-15",
   "top": [
     {
       "rank": 1,
-      "full_name": "Koimsurai/Arke",
-      "stars": 21564,
-      "week_growth": 17146
+      "full_name": "walidboulanouar/freefall",
+      "stars": 38879,
+      "week_growth": 34246
     },
     {
       "rank": 2,
-      "full_name": "ccch1mneyyy/dsh-Go",
-      "stars": 67539,
-      "week_growth": 14536
+      "full_name": "Koimsurai/Arke",
+      "stars": 23200,
+      "week_growth": 18782
     },
     {
       "rank": 3,
-      "full_name": "Ray-lea/Argus",
-      "stars": 29575,
-      "week_growth": 10350
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "stars": 69213,
+      "week_growth": 12705
     },
     {
       "rank": 4,
-      "full_name": "wrong-nebula/sculta",
-      "stars": 34284,
-      "week_growth": 9061
+      "full_name": "Ray-lea/Argus",
+      "stars": 31529,
+      "week_growth": 10494
     },
     {
       "rank": 5,
-      "full_name": "rokartur/rscode",
-      "stars": 14218,
-      "week_growth": 7637
+      "full_name": "wrong-nebula/sculta",
+      "stars": 35429,
+      "week_growth": 7439
     },
     {
       "rank": 6,
-      "full_name": "skuza-oss/vodka",
-      "stars": 16244,
-      "week_growth": 7191
+      "full_name": "mattpocock/skills",
+      "stars": 354822,
+      "week_growth": 6775
     },
     {
       "rank": 7,
-      "full_name": "mattpocock/skills",
-      "stars": 353966,
-      "week_growth": 7164
+      "full_name": "morluto/rea",
+      "stars": 506998,
+      "week_growth": 6641
     },
     {
       "rank": 8,
       "full_name": "BaaRai/ARTEX",
-      "stars": 47875,
-      "week_growth": 6882
+      "stars": 48973,
+      "week_growth": 6371
     },
     {
       "rank": 9,
-      "full_name": "morluto/rea",
-      "stars": 505793,
-      "week_growth": 6779
+      "full_name": "LewisOrton/tailremote",
+      "stars": 13104,
+      "week_growth": 6339
     },
     {
       "rank": 10,
-      "full_name": "tiann/iDroid",
-      "stars": 17778,
-      "week_growth": 5362
+      "full_name": "skuza-oss/vodka",
+      "stars": 17402,
+      "week_growth": 6255
     },
     {
       "rank": 11,
-      "full_name": "DietrichGebert/ponytail",
-      "stars": 217288,
-      "week_growth": 4446
+      "full_name": "tiann/iDroid",
+      "stars": 18375,
+      "week_growth": 4550
     },
     {
       "rank": 12,
-      "full_name": "gary23w/f-ck_data_brokers",
-      "stars": 11039,
-      "week_growth": 4260
+      "full_name": "DietrichGebert/ponytail",
+      "stars": 217894,
+      "week_growth": 4118
     },
     {
       "rank": 13,
-      "full_name": "Niko1221/Strata",
-      "stars": 66953,
-      "week_growth": 3835
+      "full_name": "rokartur/rscode",
+      "stars": 14592,
+      "week_growth": 4058
     },
     {
       "rank": 14,
       "full_name": "obra/superpowers",
-      "stars": 341390,
-      "week_growth": 3788
+      "stars": 341960,
+      "week_growth": 3600
     },
     {
       "rank": 15,
-      "full_name": "sindresorhus/awesome",
-      "stars": 555948,
-      "week_growth": 3437
+      "full_name": "Niko1221/Strata",
+      "stars": 67479,
+      "week_growth": 3373
     },
     {
       "rank": 16,
-      "full_name": "deepseek-ai/deepseek-harness",
-      "stars": 298032,
-      "week_growth": 3228
+      "full_name": "sindresorhus/awesome",
+      "stars": 556493,
+      "week_growth": 3306
     },
     {
       "rank": 17,
-      "full_name": "horizon-rust/horizon",
-      "stars": 15448,
-      "week_growth": 3155
+      "full_name": "affaan-m/ECC",
+      "stars": 326416,
+      "week_growth": 3082
     },
     {
       "rank": 18,
-      "full_name": "affaan-m/ECC",
-      "stars": 325824,
-      "week_growth": 3142
+      "full_name": "deepseek-ai/deepseek-harness",
+      "stars": 298470,
+      "week_growth": 2938
     },
     {
       "rank": 19,
-      "full_name": "NousResearch/hermes-agent",
-      "stars": 274933,
-      "week_growth": 2926
+      "full_name": "anomalyco/rune",
+      "stars": 13647,
+      "week_growth": 2866
     },
     {
       "rank": 20,
-      "full_name": "anomalyco/rune",
-      "stars": 13421,
-      "week_growth": 2814
+      "full_name": "google-research/harness2",
+      "stars": 31852,
+      "week_growth": 2865
     }
   ]
 }
