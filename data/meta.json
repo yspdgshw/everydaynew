@@ -1,127 +1,127 @@
 {
-  "last_update": "2026-12-22",
-  "repo_count": 343,
-  "week_snapshot": "2026-12-15",
+  "last_update": "2026-12-23",
+  "repo_count": 345,
+  "week_snapshot": "2026-12-16",
   "top": [
     {
       "rank": 1,
       "full_name": "walidboulanouar/freefall",
-      "stars": 38879,
-      "week_growth": 34246
+      "stars": 40478,
+      "week_growth": 27870
     },
     {
       "rank": 2,
       "full_name": "Koimsurai/Arke",
-      "stars": 23200,
-      "week_growth": 18782
+      "stars": 24352,
+      "week_growth": 19934
     },
     {
       "rank": 3,
       "full_name": "ccch1mneyyy/dsh-Go",
-      "stars": 69213,
-      "week_growth": 12705
+      "stars": 70699,
+      "week_growth": 12655
     },
     {
       "rank": 4,
       "full_name": "Ray-lea/Argus",
-      "stars": 31529,
-      "week_growth": 10494
+      "stars": 33217,
+      "week_growth": 10998
     },
     {
       "rank": 5,
       "full_name": "wrong-nebula/sculta",
-      "stars": 35429,
-      "week_growth": 7439
+      "stars": 36253,
+      "week_growth": 7068
     },
     {
       "rank": 6,
-      "full_name": "mattpocock/skills",
-      "stars": 354822,
-      "week_growth": 6775
+      "full_name": "morluto/rea",
+      "stars": 508087,
+      "week_growth": 6914
     },
     {
       "rank": 7,
-      "full_name": "morluto/rea",
-      "stars": 506998,
-      "week_growth": 6641
+      "full_name": "mattpocock/skills",
+      "stars": 355587,
+      "week_growth": 6667
     },
     {
       "rank": 8,
       "full_name": "BaaRai/ARTEX",
-      "stars": 48973,
-      "week_growth": 6371
+      "stars": 50003,
+      "week_growth": 6582
     },
     {
       "rank": 9,
-      "full_name": "LewisOrton/tailremote",
-      "stars": 13104,
-      "week_growth": 6339
+      "full_name": "twobirdsfly/Hentai-Park",
+      "stars": 24487,
+      "week_growth": 6271
     },
     {
       "rank": 10,
       "full_name": "skuza-oss/vodka",
       "stars": 17402,
-      "week_growth": 6255
+      "week_growth": 5540
     },
     {
       "rank": 11,
-      "full_name": "tiann/iDroid",
-      "stars": 18375,
-      "week_growth": 4550
+      "full_name": "LewisOrton/tailremote",
+      "stars": 13654,
+      "week_growth": 5457
     },
     {
       "rank": 12,
-      "full_name": "DietrichGebert/ponytail",
-      "stars": 217894,
-      "week_growth": 4118
+      "full_name": "tiann/iDroid",
+      "stars": 19177,
+      "week_growth": 4798
     },
     {
       "rank": 13,
-      "full_name": "rokartur/rscode",
-      "stars": 14592,
-      "week_growth": 4058
+      "full_name": "DietrichGebert/ponytail",
+      "stars": 218429,
+      "week_growth": 4111
     },
     {
       "rank": 14,
-      "full_name": "obra/superpowers",
-      "stars": 341960,
-      "week_growth": 3600
+      "full_name": "rokartur/rscode",
+      "stars": 15038,
+      "week_growth": 3731
     },
     {
       "rank": 15,
-      "full_name": "Niko1221/Strata",
-      "stars": 67479,
-      "week_growth": 3373
+      "full_name": "obra/superpowers",
+      "stars": 342471,
+      "week_growth": 3572
     },
     {
       "rank": 16,
       "full_name": "sindresorhus/awesome",
-      "stars": 556493,
-      "week_growth": 3306
+      "stars": 557018,
+      "week_growth": 3518
     },
     {
       "rank": 17,
-      "full_name": "affaan-m/ECC",
-      "stars": 326416,
-      "week_growth": 3082
+      "full_name": "google-research/harness2",
+      "stars": 32571,
+      "week_growth": 3498
     },
     {
       "rank": 18,
-      "full_name": "deepseek-ai/deepseek-harness",
-      "stars": 298470,
-      "week_growth": 2938
+      "full_name": "Niko1221/Strata",
+      "stars": 67994,
+      "week_growth": 3417
     },
     {
       "rank": 19,
-      "full_name": "anomalyco/rune",
-      "stars": 13647,
-      "week_growth": 2866
+      "full_name": "affaan-m/ECC",
+      "stars": 326998,
+      "week_growth": 3288
     },
     {
       "rank": 20,
-      "full_name": "google-research/harness2",
-      "stars": 31852,
-      "week_growth": 2865
+      "full_name": "anomalyco/rune",
+      "stars": 14081,
+      "week_growth": 3230
     }
   ]
 }
