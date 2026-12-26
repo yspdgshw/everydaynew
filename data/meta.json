@@ -1,127 +1,127 @@
 {
-  "last_update": "2026-12-25",
-  "repo_count": 350,
-  "week_snapshot": "2026-12-18",
+  "last_update": "2026-12-26",
+  "repo_count": 351,
+  "week_snapshot": "2026-12-19",
   "top": [
     {
       "rank": 1,
       "full_name": "Koimsurai/Arke",
-      "stars": 26398,
-      "week_growth": 21980
+      "stars": 27201,
+      "week_growth": 22783
     },
     {
       "rank": 2,
-      "full_name": "stablyai/orca",
-      "stars": 211435,
-      "week_growth": 19022
+      "full_name": "anthropics/rattle",
+      "stars": 33302,
+      "week_growth": 22675
     },
     {
       "rank": 3,
-      "full_name": "gelenmedya/rustyfiles",
-      "stars": 21092,
-      "week_growth": 17250
+      "full_name": "stablyai/orca",
+      "stars": 213715,
+      "week_growth": 18970
     },
     {
       "rank": 4,
-      "full_name": "walidboulanouar/freefall",
-      "stars": 42887,
-      "week_growth": 16230
+      "full_name": "gelenmedya/rustyfiles",
+      "stars": 22197,
+      "week_growth": 18355
     },
     {
       "rank": 5,
       "full_name": "ccch1mneyyy/dsh-Go",
-      "stars": 75727,
-      "week_growth": 13828
+      "stars": 78084,
+      "week_growth": 14241
     },
     {
       "rank": 6,
-      "full_name": "Ray-lea/Argus",
-      "stars": 36366,
-      "week_growth": 11670
+      "full_name": "walidboulanouar/freefall",
+      "stars": 43774,
+      "week_growth": 12724
     },
     {
       "rank": 7,
-      "full_name": "morluto/rea",
-      "stars": 510081,
-      "week_growth": 7009
+      "full_name": "Ray-lea/Argus",
+      "stars": 37572,
+      "week_growth": 11258
     },
     {
       "rank": 8,
-      "full_name": "BaaRai/ARTEX",
-      "stars": 51820,
-      "week_growth": 6556
+      "full_name": "morluto/rea",
+      "stars": 510947,
+      "week_growth": 6877
     },
     {
       "rank": 9,
-      "full_name": "wrong-nebula/sculta",
-      "stars": 37687,
-      "week_growth": 6224
+      "full_name": "BaaRai/ARTEX",
+      "stars": 52983,
+      "week_growth": 6727
     },
     {
       "rank": 10,
-      "full_name": "mattpocock/skills",
-      "stars": 357034,
-      "week_growth": 5987
+      "full_name": "wrong-nebula/sculta",
+      "stars": 38642,
+      "week_growth": 6227
     },
     {
       "rank": 11,
       "full_name": "LewisOrton/tailremote",
-      "stars": 16360,
-      "week_growth": 5987
+      "stars": 16828,
+      "week_growth": 5622
     },
     {
       "rank": 12,
-      "full_name": "twobirdsfly/Hentai-Park",
-      "stars": 25163,
-      "week_growth": 5772
+      "full_name": "mattpocock/skills",
+      "stars": 357599,
+      "week_growth": 5439
     },
     {
       "rank": 13,
-      "full_name": "tiann/iDroid",
-      "stars": 20727,
-      "week_growth": 5078
+      "full_name": "twobirdsfly/Hentai-Park",
+      "stars": 25310,
+      "week_growth": 5348
     },
     {
       "rank": 14,
-      "full_name": "ACE-Music/ACE-Music-V1-Flash",
-      "stars": 8031,
-      "week_growth": 4013
+      "full_name": "tiann/iDroid",
+      "stars": 21168,
+      "week_growth": 4803
     },
     {
       "rank": 15,
-      "full_name": "skuza-oss/vodka",
-      "stars": 17402,
-      "week_growth": 4005
+      "full_name": "affaan-m/ECC",
+      "stars": 329057,
+      "week_growth": 4308
     },
     {
       "rank": 16,
-      "full_name": "google-research/harness2",
-      "stars": 33241,
-      "week_growth": 3981
+      "full_name": "sindresorhus/awesome",
+      "stars": 558582,
+      "week_growth": 3740
     },
     {
       "rank": 17,
       "full_name": "DietrichGebert/ponytail",
-      "stars": 219382,
-      "week_growth": 3860
+      "stars": 219786,
+      "week_growth": 3689
     },
     {
       "rank": 18,
-      "full_name": "affaan-m/ECC",
-      "stars": 328267,
-      "week_growth": 3847
+      "full_name": "google-research/harness2",
+      "stars": 33372,
+      "week_growth": 3372
     },
     {
       "rank": 19,
-      "full_name": "sindresorhus/awesome",
-      "stars": 558085,
-      "week_growth": 3699
+      "full_name": "Niko1221/Strata",
+      "stars": 69314,
+      "week_growth": 3336
     },
     {
       "rank": 20,
-      "full_name": "obra/superpowers",
-      "stars": 343385,
-      "week_growth": 3497
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 8118,
+      "week_growth": 3292
     }
   ]
 }
